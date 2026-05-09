@@ -1,0 +1,211 @@
+/* =========================
+   🌈 GLOBAL STYLING
+========================= */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  margin: 0;
+  padding: 0;
+  transition: background 0.5s, color 0.5s;
+}
+
+/* Light Mode */
+body.light {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  color: #111;
+}
+
+/* =========================
+   🧊 GLASS EFFECT
+========================= */
+.glass {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 25px;
+  margin: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.glass:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   🚀 NAVBAR
+========================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  margin: 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+}
+
+/* Dark Mode Navbar */
+body.dark .navbar {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Light Mode Navbar */
+body.light .navbar {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Navbar Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Dark Mode Link Color */
+body.dark .nav-links a {
+  color: white;
+}
+
+/* Light Mode Link Color 🔥 FIXED */
+body.light .nav-links a {
+  color: #111;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+  background: #00c6ff;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Username */
+.username {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* Theme Button */
+.theme-btn {
+  background: linear-gradient(45deg, #ffaa00, #ff8800);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Logout Button */
+.nav-links .danger {
+  background: linear-gradient(45deg, #ff4c4c, #ff0000);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* =========================
+   🧾 FORMS & INPUTS
+========================= */
+.center-box,
+.form-box {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #111;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* Primary Button */
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg, #00b09b, #96c93d);
+  color: white;
+  font-size: 16px;
+  transition: transform 0.25s ease;
+}
+
+.primary-btn:hover {
+  transform: scale(1.06);
+}
+
+/* =========================
+   📦 CARDS
+========================= */
+.card {
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* =========================
+   📐 GRID
+========================= */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* =========================
+   📊 CHARTS
+========================= */
+.chart-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* =========================
+   🔔 TOASTIFY FIX
+========================= */
+.Toastify__toast {
+  border-radius: 12px;
+  font-weight: 500;
+}

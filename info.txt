@@ -1,0 +1,46 @@
+TERMINAL - 1
+>>>cd contract
+>>>ganache --port 7545 --chain.chainId 1337
+-----------------------------------------
+------------------------------------
+TERMINAL - 2
+>>>cd contract
+>>>npx hardhat run scripts/deploy.js --network ganache
+-------------------------------------------------------
+-----------------------
+
+TERMINAL - 3
+>>>cd frontend
+>>>npm run dev
+
+
+
+
+/contracts
+ └── LandRegistry.sol
+
+/src
+ ├── blockchain.js
+ ├── App.jsx
+ ├── main.jsx
+ ├── index.css
+ ├── routes/ProtectedRoute.jsx
+ ├── utils/pdfGenerator.js
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── Dashboard.jsx
+ │    ├── RegisterLand.jsx
+ │    ├── Transfer.jsx
+ │    ├── TransferHistory.jsx
+ │    ├── AdminPanel.jsx
+ │    ├── Stats.jsx
+
+
+
+Datasets download links:
+    Land Document Fraud Detection (Images)
+    Land Document Text Fraud (OCR + NLP)
+    Land Image Classification (Satellite / Property Images)
+    https://www.kaggle.com/datasets/divg07/casia-20-image-tampering-detection-dataset?resource=download
+    https://guillaumejaume.github.io/FUNSD/download/
+    https://zenodo.org/records/7711810#.ZAm3k-zMKEA
